@@ -102,3 +102,19 @@ spec:
  failedJobsHistoryLimit: 1
 
 ```
+
+## 5. **PersistentVolumeClaim** (PVC)
+
+```yml
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ematerai-share
+  namespace: demo
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests:
+      storage: 10Gi
+
+```
